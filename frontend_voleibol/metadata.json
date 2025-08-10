@@ -1,0 +1,6 @@
+{
+  "name": "SGFV - Gestion Voleibol",
+  "description": "Una aplicación React para gestionar configuraciones generales (Temporadas, Categorías, Sedes), afiliaciones (Instituciones, Jugadores, Técnicos, Árbitros) y usuarios del sistema para un Sistema de Gestión de Federaciones de Voleibol.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
